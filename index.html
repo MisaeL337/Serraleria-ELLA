@@ -415,6 +415,16 @@
       aspect-ratio: 4/3; background: var(--bg-card); cursor: pointer;
       transition: opacity 400ms ease, transform 400ms var(--ease-spring), border-color var(--transition-base);
     }
+    .gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 600ms var(--ease-out-expo);
+}
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
     .gallery-item.hidden { opacity: 0; transform: scale(0.93) translateY(10px); pointer-events: none; position: absolute; visibility: hidden; }
     .gallery-item:hover { border-color: var(--border-accent); transform: scale(1.025) translateY(-2px); box-shadow: 0 12px 40px rgba(0,0,0,0.35); }
     .gallery-item:hover .gallery-overlay { opacity: 1; }
@@ -817,83 +827,73 @@
          PORTFOLIO
     ═══════════════════════════════════════════════════════════════ -->
     <section class="portfolio" id="portfolio">
-      <div class="container">
-        <div class="portfolio-header">
-          <div class="reveal">
-            <span class="section-label">Nosso Portfólio</span>
-            <h2 class="section-title">Trabalhos<br />Realizados</h2>
-          </div>
-          <div class="filter-bar reveal reveal-delay-1" role="group" aria-label="Filtrar portfólio">
-            <button class="filter-btn active" data-filter="all">Todos</button>
-            <button class="filter-btn" data-filter="portoes">Portões</button>
-            <button class="filter-btn" data-filter="estruturas">Estruturas</button>
-            <button class="filter-btn" data-filter="seguranca">Segurança</button>
-          </div>
-        </div>
-        <div class="gallery-grid reveal" id="galleryGrid">
-          <div class="gallery-item" data-category="portoes">
-            <div class="gallery-img-placeholder">
-              <span class="placeholder-icon">🚪</span>
-              <span class="placeholder-label">Adicione sua foto aqui</span>
-            </div>
-            <div class="gallery-overlay">
-              <div class="gallery-title">Portão Deslizante Residencial</div>
-              <div class="gallery-cat">Portões</div>
-            </div>
-          </div>
-          <div class="gallery-item" data-category="estruturas">
-            <div class="gallery-img-placeholder">
-              <span class="placeholder-icon">🏗️</span>
-              <span class="placeholder-label">Adicione sua foto aqui</span>
-            </div>
-            <div class="gallery-overlay">
-              <div class="gallery-title">Cobertura Metálica</div>
-              <div class="gallery-cat">Estruturas</div>
-            </div>
-          </div>
-          <div class="gallery-item" data-category="seguranca">
-            <div class="gallery-img-placeholder">
-              <span class="placeholder-icon">🛡️</span>
-              <span class="placeholder-label">Adicione sua foto aqui</span>
-            </div>
-            <div class="gallery-overlay">
-              <div class="gallery-title">Grade de Proteção Janela</div>
-              <div class="gallery-cat">Segurança</div>
-            </div>
-          </div>
-          <div class="gallery-item" data-category="portoes">
-            <div class="gallery-img-placeholder">
-              <span class="placeholder-icon">🚪</span>
-              <span class="placeholder-label">Adicione sua foto aqui</span>
-            </div>
-            <div class="gallery-overlay">
-              <div class="gallery-title">Portão Basculante</div>
-              <div class="gallery-cat">Portões</div>
-            </div>
-          </div>
-          <div class="gallery-item" data-category="seguranca">
-            <div class="gallery-img-placeholder">
-              <span class="placeholder-icon">🪜</span>
-              <span class="placeholder-label">Adicione sua foto aqui</span>
-            </div>
-            <div class="gallery-overlay">
-              <div class="gallery-title">Corrimão Inox Escada</div>
-              <div class="gallery-cat">Segurança</div>
-            </div>
-          </div>
-          <div class="gallery-item" data-category="estruturas">
-            <div class="gallery-img-placeholder">
-              <span class="placeholder-icon">⚙️</span>
-              <span class="placeholder-label">Adicione sua foto aqui</span>
-            </div>
-            <div class="gallery-overlay">
-              <div class="gallery-title">Mezanino Industrial</div>
-              <div class="gallery-cat">Estruturas</div>
-            </div>
-          </div>
+  <div class="container">
+    <div class="portfolio-header">
+      <div class="reveal">
+        <span class="section-label">Nosso Portfólio</span>
+        <h2 class="section-title">Trabalhos<br />Realizados</h2>
+      </div>
+      <div class="filter-bar reveal reveal-delay-1" role="group" aria-label="Filtrar portfólio">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="portoes">Portões</button>
+        <button class="filter-btn" data-filter="estruturas">Estruturas</button>
+        <button class="filter-btn" data-filter="seguranca">Segurança</button>
+      </div>
+    </div>
+
+    <div class="gallery-grid reveal" id="galleryGrid">
+
+      <div class="gallery-item" data-category="portoes">
+        <img src="img/portao1.png" alt="Portão Deslizante Residencial" />
+        <div class="gallery-overlay">
+          <div class="gallery-title">Portão Deslizante Residencial</div>
+          <div class="gallery-cat">Portões</div>
         </div>
       </div>
-    </section>
+
+      <div class="gallery-item" data-category="estruturas">
+        <img src="img/banheiro.png" alt="Cobertura Metálica" />
+        <div class="gallery-overlay">
+          <div class="gallery-title">Cobertura Metálica</div>
+          <div class="gallery-cat">Estruturas</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="seguranca">
+        <img src="img/escada.png" alt="Grade de Proteção Janela" />
+        <div class="gallery-overlay">
+          <div class="gallery-title">Grade de Proteção Janela</div>
+          <div class="gallery-cat">Segurança</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="portoes">
+        <img src="img/janela.png" alt="Portão Basculante" />
+        <div class="gallery-overlay">
+          <div class="gallery-title">Portão Basculante</div>
+          <div class="gallery-cat">Portões</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="seguranca">
+        <img src="img/{8420C1D4-B52B-4E49-9F1B-3AF12416B8B5}.png" alt="Corrimão Inox Escada" />
+        <div class="gallery-overlay">
+          <div class="gallery-title">Corrimão Inox Escada</div>
+          <div class="gallery-cat">Segurança</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="estruturas">
+        <img src="img/{2AB27E65-5627-46B2-869A-A49F84E070BD}.png" alt="Mezanino Industrial" />
+        <div class="gallery-overlay">
+          <div class="gallery-title">Mezanino Industrial</div>
+          <div class="gallery-cat">Estruturas</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
     <!-- ═══════════════════════════════════════════════════════════════
          DEPOIMENTOS
